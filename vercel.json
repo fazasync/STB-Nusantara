@@ -1,0 +1,19 @@
+{
+  "version": 2,
+  "builds": [
+    { "src": "public/index.php", "use": "vercel-php@0.7.3" }
+  ],
+  "routes": [
+    { "src": "/(.*)", "dest": "public/index.php" }
+  ],
+  "env": {
+    "APP_ENV": "production",
+    "APP_DEBUG": "false",
+    "APP_KEY": "@app_key",
+    "APP_URL": "https://stb-nusantara.vercel.app",
+    "DB_CONNECTION": "pgsql",
+    "SESSION_DRIVER": "cookie",
+    "CACHE_STORE": "array",
+    "LOG_CHANNEL": "stderr"
+  }
+}
