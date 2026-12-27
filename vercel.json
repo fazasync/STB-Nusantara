@@ -9,7 +9,7 @@
   "env": {
     "APP_ENV": "production",
     "APP_DEBUG": "false",
-    "APP_KEY": "@app_key",
+    "APP_KEY": "base64:kVLWJSIJen0/+B1/OUr0U9bs1fvgjROkLyo18QSz74Y=",
     "APP_URL": "https://stb-nusantara.vercel.app",
     "DB_CONNECTION": "pgsql",
     "SESSION_DRIVER": "cookie",
