@@ -14,6 +14,7 @@
   "env": {
     "APP_ENV": "production",
     "APP_DEBUG": "false",
+    "APP_KEY": "base64:JR9AX9eV5jJZWYh8kaX96WhNpP1Q6roKCbqlsDZS6Rk=",
     "APP_URL": "https://stb-nusantara.vercel.app",
     "APP_CONFIG_CACHE": "/tmp/config.php",
     "APP_EVENTS_CACHE": "/tmp/events.php",
