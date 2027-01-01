@@ -216,7 +216,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
           <!-- Desktop CTA + Mobile Hamburger -->
           <div class="flex items-center gap-gutter-sm">
-            <a href="#inkubator-bisnis" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden sm:inline-flex items-center justify-center min-h-tap-target px-gutter-lg py-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2">
+            <a href="{{ route('pkkmb.registration') }}" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden sm:inline-flex items-center justify-center min-h-tap-target px-gutter-lg py-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2">
               <span data-design-text-token="label-lg">Daftar PMB 2027</span>
             </a>
 
