@@ -1,28 +1,19 @@
 {
   "version": 2,
   "functions": {
-    "api/index.php": {
-      "runtime": "vercel-php@0.9.0"
-    }
+    "api/index.php": { "runtime": "vercel-php@0.9.0" }
   },
   "routes": [
-    { "src": "/build/(.*)", "dest": "/build/$1" },
-    { "src": "/images/(.*)", "dest": "/images/$1" },
     { "src": "/(.*)", "dest": "/api/index.php" }
   ],
-  "outputDirectory": "public",
   "env": {
     "APP_ENV": "production",
     "APP_DEBUG": "true",
-    "APP_KEY": "base64:JR9AX9eV5jJZWYh8kaX96WhNpP1Q6roKCbqlsDZS6Rk=",
-    "APP_URL": "https://stb-nusantara.vercel.app",
     "DB_CONNECTION": "pgsql",
     "DB_HOST": "db.ftqinuwtgedxaigmpesu.supabase.co",
     "DB_PORT": "6543",
     "DB_DATABASE": "postgres",
     "DB_USERNAME": "postgres",
-    "DB_PASSWORD": "#q?nqhuTj/nmy8V",
-    "SESSION_DRIVER": "cookie",
-    "LOG_CHANNEL": "stderr"
+    "DB_PASSWORD": "#q?nqhuTj/nmy8V"
   }
 }
