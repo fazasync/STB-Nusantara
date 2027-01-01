@@ -56,6 +56,8 @@ class PublicPortalController extends Controller
         return back()->with('success', 'Pendaftaran PKKMB 2027 berhasil diterima.');
     }
 
+    /**
+     * Show study programs.
      */
     public function programs()
     {
