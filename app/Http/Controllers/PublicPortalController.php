@@ -36,8 +36,26 @@ class PublicPortalController extends Controller
         ));
     }
 
-    /**
-     * Show all study programs.
+    public function pkkmbRegistration()
+    {
+        return view('pkkmb-registration');
+    }
+
+    public function pkkmbRegister(\Illuminate\Http\Request $request)
+    {
+        $validated = $request->validate([
+            'name' => 'required|string|max:255',
+            'nim' => 'required|string|unique:pkkmb_registrations,nim',
+            'study_program' => 'required|string',
+            'phone' => 'nullable|string',
+            'email' => 'nullable|email',
+        ]);
+
+        \App\Models\PkkmbRegistration::create($validated);
+
+        return back()->with('success', 'Pendaftaran PKKMB 2027 berhasil diterima.');
+    }
+
      */
     public function programs()
     {

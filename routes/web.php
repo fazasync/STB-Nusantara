@@ -16,6 +16,8 @@ use Illuminate\Support\Facades\Route;
 
 // Public portal routes
 Route::get('/', [PublicPortalController::class, 'index'])->name('home');
+Route::get('/pkkmb-2027', [PublicPortalController::class, 'pkkmbRegistration'])->name('pkkmb.registration');
+Route::post('/pkkmb-2027', [PublicPortalController::class, 'pkkmbRegister'])->name('pkkmb.register');
 Route::get('/program-studi', [PublicPortalController::class, 'programs'])->name('programs');
 Route::get('/startups', [PublicPortalController::class, 'startups'])->name('startups.index');
 Route::get('/startups/{startup}', [PublicPortalController::class, 'startup'])->name('startups.show');
