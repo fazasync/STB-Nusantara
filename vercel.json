@@ -4,6 +4,8 @@
     "api/index.php": { "runtime": "vercel-php@0.9.0" }
   },
   "routes": [
+    { "src": "/build/(.*)", "dest": "/build/$1" },
+    { "src": "/images/(.*)", "dest": "/images/$1" },
     { "src": "/(.*)", "dest": "/api/index.php" }
   ],
   "outputDirectory": "public",
@@ -15,6 +17,8 @@
     "DB_PORT": "6543",
     "DB_DATABASE": "postgres",
     "DB_USERNAME": "postgres",
-    "DB_PASSWORD": "#q?nqhuTj/nmy8V"
+    "DB_PASSWORD": "#q?nqhuTj/nmy8V",
+    "SESSION_DRIVER": "cookie",
+    "LOG_CHANNEL": "stderr"
   }
 }
