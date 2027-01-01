@@ -17,21 +17,26 @@ require __DIR__.'/../vendor/autoload.php';
 /** @var Application $app */
 $app = require_once __DIR__.'/../bootstrap/app.php';
 
+// Tambahkan ini untuk memaksa bootstrap
+$app->bootstrapWith([
+    \Illuminate\Foundation\Bootstrap\LoadEnvironmentVariables::class,
+    \Illuminate\Foundation\Bootstrap\LoadConfiguration::class,
+    \Illuminate\Foundation\Bootstrap\HandleExceptions::class,
+    \Illuminate\Foundation\Bootstrap\RegisterFacades::class,
+    \Illuminate\Foundation\Bootstrap\RegisterProviders::class,
+    \Illuminate\Foundation\Bootstrap\BootProviders::class,
+]);
+
 if (isset($_ENV['VERCEL'])) {
-    $storagePath = '/tmp/storage';
+    $storagePath = '/tmp'; // Arahkan ke /tmp langsung
     $app->useStoragePath($storagePath);
 
-    // Pastikan folder yang diperlukan ada
-    $paths = [
-        $storagePath.'/framework/views',
-        $storagePath.'/framework/cache',
-        $storagePath.'/framework/sessions',
-        $storagePath.'/logs'
-    ];
-
-    foreach ($paths as $path) {
+    // Pastikan folder-folder wajib ada
+    $dirs = ['framework/views', 'framework/cache', 'framework/sessions', 'logs'];
+    foreach ($dirs as $dir) {
+        $path = $storagePath . '/' . $dir;
         if (!is_dir($path)) {
-            mkdir($path, 0755, true);
+            mkdir($path, 0777, true); // Gunakan 0777 untuk keamanan file system Vercel
         }
     }
 }
