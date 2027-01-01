@@ -13,9 +13,9 @@ class IncubationController extends Controller
      */
     public function index()
     {
-        $programs = IncubationProgram::latest()->paginate(10);
+        $incubations = IncubationProgram::latest()->paginate(10);
 
-        return view('admin.incubation.index', compact('programs'));
+        return view('admin.incubation.index', compact('incubations'));
     }
 
     /**

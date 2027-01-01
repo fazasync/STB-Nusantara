@@ -33,7 +33,7 @@
                     </tr>
                 </thead>
                 <tbody class="text-light-on-surface">
-                    @foreach ($startups as $startup)
+                    @forelse ($startups as $startup)
                     <tr class="border-b border-light-outline-variant hover:bg-light-surface-container-low transition-colors">
                         <td class="p-gutter-md">
                             @if ($startup->logo && Storage::disk('public')->exists($startup->logo))
@@ -66,7 +66,7 @@
                     <tr>
                         <td colspan="6" class="p-gutter-lg text-center text-light-on-surface-variant">Belum ada data startup.</td>
                     </tr>
-                    @endforeach
+                    @endforelse
                 </tbody>
             </table>
         </div>

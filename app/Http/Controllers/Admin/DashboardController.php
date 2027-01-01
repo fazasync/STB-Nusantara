@@ -11,6 +11,10 @@ class DashboardController extends Controller
      */
     public function index()
     {
-        return view('admin.dashboard');
+        $startupsCount = \App\Models\Startup::count();
+        $productsCount = \App\Models\Product::count();
+        $incubationsCount = \App\Models\IncubationProgram::count();
+
+        return view('admin.dashboard', compact('startupsCount', 'productsCount', 'incubationsCount'));
     }
 }

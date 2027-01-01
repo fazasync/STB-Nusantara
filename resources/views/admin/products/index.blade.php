@@ -32,7 +32,7 @@
                     </tr>
                 </thead>
                 <tbody class="text-light-on-surface">
-                    @foreach ($products as $product)
+                    @forelse ($products as $product)
                     <tr class="border-b border-light-outline-variant hover:bg-light-surface-container-low transition-colors">
                         <td class="p-gutter-md">
                             @if ($product->image && Storage::disk('public')->exists($product->image))
@@ -59,7 +59,7 @@
                     <tr>
                         <td colspan="5" class="p-gutter-lg text-center text-light-on-surface-variant">Belum ada data produk.</td>
                     </tr>
-                    @endforeach
+                    @endforelse
                 </tbody>
             </table>
         </div>

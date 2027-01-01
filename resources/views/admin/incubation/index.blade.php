@@ -33,7 +33,7 @@
                     </tr>
                 </thead>
                 <tbody class="text-light-on-surface">
-                    @foreach ($incubations as $incubation)
+                    @forelse ($incubations as $incubation)
                     <tr class="border-b border-light-outline-variant hover:bg-light-surface-container-low transition-colors">
                         <td class="p-gutter-md font-body text-body-sm">{{ $incubation->name }}</td>
                         <td class="p-gutter-md font-body text-body-sm">{{ $incubation->mentor }}</td>
@@ -58,7 +58,7 @@
                     <tr>
                         <td colspan="6" class="p-gutter-lg text-center text-light-on-surface-variant">Belum ada data program inkubasi.</td>
                     </tr>
-                    @endforeach
+                    @endforelse
                 </tbody>
             </table>
         </div>
