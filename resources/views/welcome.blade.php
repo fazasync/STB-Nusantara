@@ -247,7 +247,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             <a href="#fasilitas" class="mobile-nav-link flex items-center min-h-tap-target px-gutter-md rounded font-label text-label-lg text-light-on-surface hover:bg-light-surface-container-low">
               <span data-design-text-token="label-lg">Fasilitas Kampus</span>
             </a>
-            <a href="#kontak" class="mobile-nav-link flex items-center justify-center min-h-tap-target mt-gutter-xs px-gutter-lg rounded bg-light-primary text-light-on-primary font-label text-label-lg">
+            <a href="{{ route('pkkmb.registration') }}" class="mobile-nav-link flex items-center justify-center min-h-tap-target mt-gutter-xs px-gutter-lg rounded bg-light-primary text-light-on-primary font-label text-label-lg">
               <span data-design-text-token="label-lg">Daftar PMB 2027</span>
             </a>
           </div>

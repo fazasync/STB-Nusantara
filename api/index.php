@@ -2,15 +2,10 @@
 
 require __DIR__ . '/../vendor/autoload.php';
 
-// JANGAN gunakan require_once 'bootstrap/app.php' karena gagal memuat service
-// Kita gunakan entry point standar Laravel 11/12/13+ yang sudah teruji untuk Vercel
+// Memuat aplikasi
 $app = require_once __DIR__ . '/../bootstrap/app.php';
 
-// Manually register config service provider yang selalu hilang
-$app->register(Illuminate\Foundation\Providers\ConsoleSupportServiceProvider::class);
-$app->register(Illuminate\View\ViewServiceProvider::class);
-
-// Boot kernel
+// Mengambil Kernel dan menghandle request
 $kernel = $app->make(Illuminate\Contracts\Http\Kernel::class);
 
 $response = $kernel->handle(
