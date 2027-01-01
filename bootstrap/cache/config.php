@@ -125,14 +125,6 @@
   array (
     'default' => 'gd',
   ),
-  'view' => 
-  array (
-    'paths' => 
-    array (
-      0 => 'C:\\Users\\INFINIX\\Documents\\Perkuliahan\\Interaksi Manusia dan Komputer\\UAS\\app\\resources\\views',
-    ),
-    'compiled' => 'C:\\Users\\INFINIX\\Documents\\Perkuliahan\\Interaksi Manusia dan Komputer\\UAS\\app\\storage\\framework\\views',
-  ),
   'app' => 
   array (
     'name' => 'Laravel',
@@ -839,6 +831,14 @@
     'same_site' => 'lax',
     'partitioned' => false,
     'serialization' => 'json',
+  ),
+  'view' => 
+  array (
+    'paths' => 
+    array (
+      0 => 'C:\\Users\\INFINIX\\Documents\\Perkuliahan\\Interaksi Manusia dan Komputer\\UAS\\app\\resources\\views',
+    ),
+    'compiled' => 'C:\\Users\\INFINIX\\Documents\\Perkuliahan\\Interaksi Manusia dan Komputer\\UAS\\app\\storage\\framework\\views',
   ),
   'tinker' => 
   array (

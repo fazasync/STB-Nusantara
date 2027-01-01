@@ -13,7 +13,7 @@ app('router')->setCompiledRoutes(
         array (
           0 => 
           array (
-            '_route' => 'generated::PFdGo6Xx71iz6ATA',
+            '_route' => 'generated::nUVzdYTB1fYnvyWF',
           ),
           1 => NULL,
           2 => 
@@ -817,7 +817,7 @@ app('router')->setCompiledRoutes(
   ),
   'attributes' => 
   array (
-    'generated::PFdGo6Xx71iz6ATA' => 
+    'generated::nUVzdYTB1fYnvyWF' => 
     array (
       'methods' => 
       array (
@@ -829,7 +829,7 @@ app('router')->setCompiledRoutes(
       array (
         'uses' => 'Illuminate\\Foundation\\Http\\HealthCheck@__invoke',
         'controller' => 'Illuminate\\Foundation\\Http\\HealthCheck',
-        'as' => 'generated::PFdGo6Xx71iz6ATA',
+        'as' => 'generated::nUVzdYTB1fYnvyWF',
       ),
       'fallback' => false,
       'defaults' => 
@@ -2228,7 +2228,7 @@ app('router')->setCompiledRoutes(
                         $config,
                         $isProduction
                     ))($request, $path);
-                }";s:5:"scope";s:47:"Illuminate\\Filesystem\\FilesystemServiceProvider";s:4:"this";N;s:4:"self";i:1578;}}',
+                }";s:5:"scope";s:47:"Illuminate\\Filesystem\\FilesystemServiceProvider";s:4:"this";N;s:4:"self";i:855;}}',
         'as' => 'storage.local',
       ),
       'fallback' => false,
@@ -2261,7 +2261,7 @@ app('router')->setCompiledRoutes(
                         $config,
                         $isProduction
                     ))($request, $path);
-                }";s:5:"scope";s:47:"Illuminate\\Filesystem\\FilesystemServiceProvider";s:4:"this";N;s:4:"self";i:1597;}}',
+                }";s:5:"scope";s:47:"Illuminate\\Filesystem\\FilesystemServiceProvider";s:4:"this";N;s:4:"self";i:874;}}',
         'as' => 'storage.local.upload',
       ),
       'fallback' => false,
