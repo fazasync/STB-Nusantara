@@ -2,36 +2,15 @@
 
 require __DIR__ . '/../vendor/autoload.php';
 
+// JANGAN gunakan require_once 'bootstrap/app.php' karena gagal memuat service
+// Kita gunakan entry point standar Laravel 11/12/13+ yang sudah teruji untuk Vercel
 $app = require_once __DIR__ . '/../bootstrap/app.php';
 
-// PAKSA Registrasi Service Dasar jika hilang (Fix BindingResolutionException)
-$essentialProviders = [
-    Illuminate\View\ViewServiceProvider::class,
-    Illuminate\Routing\RoutingServiceProvider::class,
-    Illuminate\Events\EventServiceProvider::class,
-    Illuminate\Filesystem\FilesystemServiceProvider::class,
-];
+// Manually register config service provider yang selalu hilang
+$app->register(Illuminate\Foundation\Providers\ConsoleSupportServiceProvider::class);
+$app->register(Illuminate\View\ViewServiceProvider::class);
 
-foreach ($essentialProviders as $provider) {
-    if (!$app->bound($provider) && !class_exists($provider, false)) {
-        $app->register($provider);
-    }
-}
-
-// Setup Storage untuk Vercel (PENTING)
-if (isset($_ENV['VERCEL'])) {
-    $app->useStoragePath('/tmp');
-
-    // Pastikan folder untuk compiled views ada di /tmp
-    $viewPath = '/tmp/framework/views';
-    if (!is_dir($viewPath)) {
-        @mkdir($viewPath, 0777, true);
-    }
-
-    // Paksa config view mengarah ke /tmp
-    $app['config']->set('view.compiled', $viewPath);
-}
-
+// Boot kernel
 $kernel = $app->make(Illuminate\Contracts\Http\Kernel::class);
 
 $response = $kernel->handle(
